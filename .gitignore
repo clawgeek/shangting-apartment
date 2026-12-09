@@ -1,0 +1,28 @@
+# Java
+target/
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+build.log
+*.log
+
+# Node
+node_modules/
+dist/
+npm-install.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local env
+.env
+*.local
